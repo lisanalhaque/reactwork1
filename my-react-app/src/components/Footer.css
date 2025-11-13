@@ -1,0 +1,13 @@
+footer {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  color: var(--color-cream);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 4rem;
+  border-top: 2px solid var(--color-gold);
+  box-shadow: 0 -4px 20px rgba(212, 175, 55, 0.3);
+}
+
+footer p {
+  font-size: 1rem;
+}
